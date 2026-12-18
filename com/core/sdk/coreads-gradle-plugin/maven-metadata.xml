@@ -3,8 +3,8 @@
   <groupId>com.core.sdk</groupId>
   <artifactId>coreads-gradle-plugin</artifactId>
   <versioning>
-    <latest>1.0.1-next-gen</latest>
-    <release>1.0.1-next-gen</release>
+    <latest>1.0.1-adjust</latest>
+    <release>1.0.1-adjust</release>
     <versions>
       <version>1.0.8</version>
       <version>1.0.9</version>
@@ -32,7 +32,8 @@
       <version>next-gen-1.0.1</version>
       <version>1.1.12</version>
       <version>1.0.1-next-gen</version>
+      <version>1.0.1-adjust</version>
     </versions>
-    <lastUpdated>20261217133816</lastUpdated>
+    <lastUpdated>20261218125536</lastUpdated>
   </versioning>
 </metadata>
